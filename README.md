@@ -1,5 +1,6 @@
+![Alternatif Metin](banner.png)
 ## Hi there 👋
-My name is Hazar. I'm from Türkiye. I live in Bilecik. I completed military service. I'm a student of computer programming and working part-time in technical service at Bilecik Şeyh Edebali University. I'm learning databases and programming.
+My name is Hazar. I'm from Türkiye. I live in Bilecik. I completed military service. I'm a student of computer programming and working part-time in technical service at Bilecik Şeyh Edebali University. I'm learning computer programming.
 
 ## Contact Me
 ✉️ hazar7834@hotmail.com
