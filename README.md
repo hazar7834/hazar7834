@@ -4,7 +4,7 @@ My name is Hazar. I'm from Türkiye. I live in Bilecik. I completed military ser
 
 ## My Skills
 - C# Console Application
-- C# Windows Form Application(.NET Framework)
+- C# Windows Forms Application(.NET Framework)
 - SQL Server & T-SQL
 
 ## Contact Me
