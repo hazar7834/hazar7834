@@ -8,5 +8,5 @@ My name is Hazar. I'm from Türkiye. I live in Bilecik. I completed military ser
 - SQL Server & T-SQL
 
 ## Contact Me
-✉️ hazar7834@hotmail.com
-📱 +90 507 812 7834
+- hazar7834@hotmail.com ✉️
+- +90 507 812 7834 📱
